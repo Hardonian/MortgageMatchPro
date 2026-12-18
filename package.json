@@ -208,7 +208,7 @@
     "@playwright/test": "^1.56.1",
     "@react-native/eslint-config": "^0.72.2",
     "@react-native/metro-config": "^0.87.1",
-    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^13.4.0",
     "@testing-library/user-event": "^14.6.13",
     "@tsconfig/react-native": "^3.0.0",
