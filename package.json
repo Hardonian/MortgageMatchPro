@@ -205,7 +205,7 @@
     "@babel/preset-env": "^7.20.0",
     "@babel/runtime": "^7.20.0",
     "@octokit/rest": "^22.0.1",
-    "@playwright/test": "^1.56.1",
+    "@playwright/test": "^1.66.1",
     "@react-native/eslint-config": "^0.72.2",
     "@react-native/metro-config": "^0.87.1",
     "@testing-library/jest-dom": "^8.0.0",
